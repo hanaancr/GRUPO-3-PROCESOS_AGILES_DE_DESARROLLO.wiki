@@ -26,7 +26,7 @@
 				* Daury <br><br>*Camilo
  </td>
 			<td style="width: 25px; text-align: center;">
-				Responsables de construir el front end</td>
+				Responsables de construir el frontend</td>
 			<td style="width: 25px; text-align: justify;">
 				</td>
 			<td style="width:25px; text-align: center;">
@@ -37,7 +37,7 @@
 				* Julián<br><br>*Rafael
  </td>
 			<td style="width: 25px; text-align: center;">
-				Responsables de construir el front end</td>
+				Responsables de construir el backend</td>
 			<td style="width: 25px; text-align: justify;">
 				</td>
 			<td style="width:25px; text-align: center;">
