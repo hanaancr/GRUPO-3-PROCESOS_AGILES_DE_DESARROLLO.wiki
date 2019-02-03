@@ -1,5 +1,13 @@
 
 # Fase de incepción
+
+***
+
+# Visión del proyecto
+
+***
+
+# Alcance
 **Objetivo**
 Desarrollar una galería multimedia para la web en la que se reseñen imágenes, videos y audios
 
@@ -17,13 +25,17 @@ Se utilizará la estrategia de "Pila de elementos de trabajo" usando Trello
 
 **Estrategia para requisitos No funcionales**
 Lista explícita en la que se capturan los requisitos no funcionales por separado aislados de la lista general de los elementos de trabajo.
+***
 
-# Visión del proyecto
-
-# Alcance
  
 # Estrategia técnica
+
+***
+
  
 # Planeación
+
+***
+
  
 # Formulación del ambiente de trabajo
