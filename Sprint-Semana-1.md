@@ -2,6 +2,6 @@
 
 ***
 
-## Modelo de datos
+* ## Modelo de datos
 
-## [Código fuente](https://github.com/hanaancr/Grupo-3-Procesos-giles-de-desarrollo)
+* ## [Código fuente](https://github.com/hanaancr/Grupo-3-Procesos-giles-de-desarrollo)
