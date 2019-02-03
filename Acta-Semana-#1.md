@@ -45,7 +45,7 @@
 				- Configuración de modelos en la consola de administración de Django
 				- Página básica de listado de galería multimedia
 				- Despliegue de aplicación Django en heroku.
-				</td>
+			</td>
 			<td style="width:25px; text-align: center;">
 				
 			</td>
