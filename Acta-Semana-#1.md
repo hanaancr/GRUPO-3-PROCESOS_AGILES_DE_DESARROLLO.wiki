@@ -35,7 +35,7 @@
 		</tr>
 <tr>
 			<td style="width: 25px; text-align: center;">
-				* Julián<br><br>*Rafael
+				* Julian Andres Picon Rincon<br><br>*Rafael Alexande Bermudez Riveros
  </td>
 			<td style="width: 25px; text-align: center;">
 				Responsables de construir el backend</td>
