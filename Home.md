@@ -13,6 +13,6 @@
 
 
 ***
-[Planeación del proyecto](https://github.com/hanaancr/Grupo-3-Procesos-giles-de-desarrollo/wiki/Planeaci%C3%B3n)
-Actas de reuniones
-Sprints
+* [Planeación del proyecto](https://github.com/hanaancr/Grupo-3-Procesos-giles-de-desarrollo/wiki/Planeaci%C3%B3n)
+* Actas de reuniones
+* Sprints
