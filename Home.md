@@ -13,10 +13,6 @@
 
 
 ***
-
-## Fase de incepción
-## Visión del proyecto
-## Alcance 
-## Estrategia técnica 
-## Planeación 
-## Formulación del ambiente de trabajo
+[Planeación del proyecto](https://github.com/hanaancr/Grupo-3-Procesos-giles-de-desarrollo/wiki/Planeaci%C3%B3n)
+Actas de reuniones
+Sprints
