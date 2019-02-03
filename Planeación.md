@@ -1,12 +1,28 @@
 
-## Fase de incepción
+# Fase de incepción
+## Objetivo
+Desarrollar una galería multimedia para la web en la que se reseñen imágenes, videos y audios
 
-## Visión del proyecto
+## Nivel de detalle para el modelado de requerimientos:
+Básico y durante la ejecución del proyecto se ira especificando al nivel que se vaya requiriendo.
 
-## Alcance
+## Modelo a utilizar
+Lluvia de ideas, modelo entidad relación
+
+## Estrategia de modelamiento 
+Se llevarán a cabo sesiones informales en videoconferencia
+
+## Estrategia de administración de ítems de trabajo
+Se utilizará la estrategia de "Pila de elementos de trabajo" usando Trello
+
+## Estrategia para requisitos No funcionales
+
+# Visión del proyecto
+
+# Alcance
  
-## Estrategia técnica
+# Estrategia técnica
  
-## Planeación
+# Planeación
  
-## Formulación del ambiente de trabajo
+# Formulación del ambiente de trabajo
