@@ -40,13 +40,14 @@
 			<td style="width: 25px; text-align: center;">
 				Responsables de construir el backend</td>
 			<td style="width: 25px; text-align: justify;">
-				</td>
-			<td style="width:25px; text-align: center;">
-				- Construcción arquitectura inicial de la aplicación Python-Django
+                                - Construcción arquitectura inicial de la aplicación Python-Django
 				- Creación de modelos iniciales a partir de Modelo de Base de datos definido
 				- Configuración de modelos en la consola de administración de Django
 				- Página básica de listado de galería multimedia
 				- Despliegue de aplicación Django en heroku.
+				</td>
+			<td style="width:25px; text-align: center;">
+				
 			</td>
 		</tr>
 	</tbody>
