@@ -1,5 +1,3 @@
-# Planeación
-
 
 ## Fase de incepción
 
