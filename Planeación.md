@@ -22,7 +22,8 @@ Se llevarán a cabo sesiones informales en videoconferencia
 
 * ## **Estrategia de administración de ítems de trabajo**
 Se utilizará la estrategia de "Pila de elementos de trabajo" usando Trello
-[Ir a Trello](https://trello.com/b/SVyLRZxW/proyecto-galer%C3%ADa-multimedia)* ## **Estrategia para requisitos No funcionales**
+[Ir a Trello](https://trello.com/b/SVyLRZxW/proyecto-galer%C3%ADa-multimedia)<br><br>
+* ## **Estrategia para requisitos No funcionales**
 Lista explícita en la que se capturan los requisitos no funcionales por separado aislados de la lista general de los elementos de trabajo.
 ***
 
