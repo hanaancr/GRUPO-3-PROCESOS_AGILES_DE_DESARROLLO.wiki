@@ -23,7 +23,8 @@
 		</tr>
 		<tr>
 			<td style="width: 25px; text-align: center;">
-				* Daury <br><br>*Camilo
+				* Camilo Andres Sanchez Salamanca
+ <br><br>*Daury Nathaly Lecca Hernandez
  </td>
 			<td style="width: 25px; text-align: center;">
 				Responsables de construir el frontend</td>
