@@ -12,7 +12,6 @@
 * Rafael  Alexande  Bermudez  Riveros
 
 
-***
-* [Planeación del proyecto](https://github.com/hanaancr/Grupo-3-Procesos-giles-de-desarrollo/wiki/Planeaci%C3%B3n)
-* [Actas de reuniones](https://github.com/hanaancr/Grupo-3-Procesos-giles-de-desarrollo/wiki/Actas-de-reuniones)
-* [Sprints](https://github.com/hanaancr/Grupo-3-Procesos-giles-de-desarrollo/wiki/Sprints)
+## Entregas
+
+* [Entrega #1 - Apropiación Tecnológica](https://github.com/hanaancr/GRUPO-3-PROCESOS_AGILES_DE_DESARROLLO/wiki/Entrega-%231)
