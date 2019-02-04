@@ -2,7 +2,7 @@
 
 ### Modelado de BD
 
-![Screenshot](https://github.com/hanaancr/GRUPO-3-PROCESOS_AGILES_DE_DESARROLLO/blob/master/modelosydiagramas/ModeloEntidadRelacion.jpeg?raw=true)
+![Modelo entidad relación](https://github.com/hanaancr/GRUPO-3-PROCESOS_AGILES_DE_DESARROLLO/blob/master/modelosydiagramas/Modelo_entidad_relacion.png)
 
 ### Página Inicial con Lista (Heroku)
 
