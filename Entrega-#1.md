@@ -4,7 +4,7 @@
 
 ![Screenshot](https://github.com/hanaancr/GRUPO-3-PROCESOS_AGILES_DE_DESARROLLO/blob/master/modelosydiagramas/ModeloEntidadRelacion.jpeg?raw=true)
 
-### Página Inicial con Lista
+### Página Inicial con Lista (Heroku)
 
 https://proyecto-agiles-grupo-no3.herokuapp.com/list/
 
