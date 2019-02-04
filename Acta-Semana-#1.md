@@ -33,14 +33,14 @@
 				Responsables de construir el frontend
 			</td>
 			<td style="width: 25px; text-align: justify;">
-				Agregar librerías Bootstrap.
-				Construir los HTML de las pantallas “lista multimedia” y “agregar archivos multimedia”.
-				Colocar estilos a las páginas del front con bootstrap.
-				Integración con back-end.
-				Desarrollar modelos en el back-end.
-				Poblar BD con información de prueba.
-				Integración con Heruku.
-				Pruebas funcionales del front.
+				- Agregar librerías Bootstrap.
+				- Construir los HTML de las pantallas “lista multimedia” y “agregar archivos multimedia”.
+				- Colocar estilos a las páginas del front con bootstrap.
+				- Integración con back-end.
+				- Desarrollar modelos en el back-end.
+				- Poblar BD con información de prueba.
+				- Integración con Heruku.
+				- Pruebas funcionales del front.
 			</td>
 			<td style="width:25px; text-align: center;">
 			</td>
